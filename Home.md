@@ -1,14 +1,18 @@
+# BOX TRANSFER MACHINE
+## Need statement
+box transfer ma
 
 
-Question and answers`
 
-Questions                                                         answers                                objective/constraint/functio11 1.Machine 
- 1.should be automatic or manual?                                 Automatic                                    objective
- 2.Machine should be ecofriendly or not?                          yes                                          objective
- 3.What should be the size of the machine?                        5-10ft                                       constraint
- 4.Do the machine should indicate after completion of              yes                                         function
-  transfer?                                                        
- 5.What is the budget of machine?                                  >5000                                       constraint
- 6.What should be the duration to prepare machine?                 2-3 months                                  constraint
- 7.What is the rate of tranfer of box per minute?                  3-4 boxes per minute                        constraint
- 8.should the machine beep after passing boxes?                    yes                                         function
+
+## Questions and answer
+|SI NO.|Questions|Answers|Objective/function/constraint|
+|------|---------|-------|-----------------------------|
+|01.|Should be automatic or manual?|Automatic|objective|
+|02.|Machine should be ecofriendly or not?|yes|objective|
+|03.|What should be size of the machine?|5-10ft|constraint|
+|04.|Do the machine should indicate after completion of transfer?|yes|function|
+|05.|What is the budget of machine?|>5000|constraint|
+|06.|What should be the duration to prepare machine?|2-3months|constraint|
+|07.|What is the rate of transfer of box per minute?|3-4boxes per minute|constraint|
+|08.|Should the machine beep after passing boxes?|yes|function|
