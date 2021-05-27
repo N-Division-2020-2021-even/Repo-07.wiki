@@ -1,0 +1,2 @@
+# Problem definition
+Design a automatic box transfer machine, which transfer box from one place to another accurately through box transfer mechanism. The machine should be user-friendly, automatic, low cost and eco-friendly. The machine should not exceed 10ft and should transfer at least 2-3 boxes per minute and budget should not exceed 5000.The machine should work 4 hours continuously, indicate on and off of machine, should indicate in case of obstacle and alert after transfer of each box.
