@@ -1,4 +1,4 @@
-#A. List of functions
+# List of functions
 1. Indicate on and off of machine.
 1. Sense the box.
 1. Hold the boxes tightly.
