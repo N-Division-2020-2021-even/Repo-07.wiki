@@ -8,5 +8,10 @@
 |   -    |price should not exceed 5000|    -     |
 
 
+Problem definiton version 1.1:
+Design the box transfer machine to transfer the boxes, which is user friendly.
 
+Problem definiton version 1.2:
+Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxesand should work contiously 4-5 hours per day.
+ 
 
