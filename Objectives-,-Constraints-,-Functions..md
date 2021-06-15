@@ -10,3 +10,7 @@
 
 Problem definiton:Design the box transfer machine to transfer the boxes, which is user friendly.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxesand should work contiously 4-5 hours per day.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxesand should work contiously 4-5 hours per day.And should not exceed 5000 Rupees ,it should hold the boxes tightly and indicate the transfer of the boxes and obstacle in between . then it must indicate after the completion of process.
 
+**FUNCTION TREE**
+
+
+<a href="https://ibb.co/Kzrd72W"><img src="https://i.ibb.co/fGxftkH/Screenshot-45.png" alt="Screenshot-45" border="0"></a>
