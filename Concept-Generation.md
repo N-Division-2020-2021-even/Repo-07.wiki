@@ -7,12 +7,23 @@
 |should reduce human work|work continuosly 4-5 hours per day|   -     |
 |   -    |price should not exceed 5000|    -     |
 ## Questions and answers
+|SI NO.|Questions|Answers|Objective/function/constraint|
+|------|---------|-------|-----------------------------|
+|01.|Should be automatic or manual?|Automatic|objective|
+|02.|Machine should be ecofriendly or not?|yes|objective|
+|03.|What should be size of the machine?|5-10ft|constraint|
+|04.|Do the machine should indicate after completion of transfer?|yes|function|
+|05.|What is the budget of machine?|>5000|constraint|
+|06.|What should be the duration to prepare machine?|2-3months|constraint|
+|07.|What is the rate of transfer of box per minute?|3-4boxes per minute|constraint|
+|08.|Should the machine beep after passing boxes?|yes|function|
 
 
 
-Problem definiton:Design the box transfer machine to transfer the boxes, which is user friendly.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxes.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxesand should work efficiently.And should be easily affordable ,it should hold the boxes tightly and indicate the transfer of the boxes and obstacle in between . then it must indicate after the completion of process.
+## Problem definiton:
+Design the box transfer machine to transfer the boxes, which is user friendly.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxes.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxesand should work efficiently.And should be easily affordable ,it should hold the boxes tightly and indicate the transfer of the boxes and obstacle in between . then it must indicate after the completion of process.
 
-**FUNCTION TREE**
+## FUNCTION TREE
 
 
 <a href="https://ibb.co/Kzrd72W"><img src="https://i.ibb.co/fGxftkH/Screenshot-45.png" alt="Screenshot-45" border="0"></a>
