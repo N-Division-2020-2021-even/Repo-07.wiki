@@ -9,3 +9,11 @@ The need of moving the manufactured components of any industrial plant is one of
 * A box transfer machine is to transfer boxes/cartons generally on an assembly line.
 * Industries worldwide use conveyers as a mechanism to transport boxes from place to place.
 * This mechanism includes strong belts, pulleys, and heavy motors to rotate the pulley to move the conveyor.
+## Links used
+|Links|
+|-----|
+|http://www.mekanizmalar.com/transport01.html|
+|http://projectseminar.org/report-box-transport-mechanism-project-report-in-pdf|
+|http://seminarprojects.com/s/box-transport-mechanism|
+|https://www.youtube.com/watch?v=tDLof06nBjU|
+
