@@ -6,6 +6,8 @@
 |eco-friendly|hold at least 10kg of boxes|indicate after transfer of boxes|
 |should reduce human work|work continuosly 4-5 hours per day|   -     |
 |   -    |price should not exceed 5000|    -     |
+## Questions and answers
+
 
 
 Problem definiton:Design the box transfer machine to transfer the boxes, which is user friendly.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxes.Design the box transfer machine to transfer the boxes, which is user friendly and automatic,atleast of 10 kg of boxesand should work efficiently.And should be easily affordable ,it should hold the boxes tightly and indicate the transfer of the boxes and obstacle in between . then it must indicate after the completion of process.
