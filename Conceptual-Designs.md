@@ -10,5 +10,4 @@
 3)
 ![](https://user-images.githubusercontent.com/84016535/122950655-415d7400-d39a-11eb-8e00-844477940e91.jpg)
 
-4)
-![](https://user-images.githubusercontent.com/83774070/122083616-a48d5a80-ce1e-11eb-845c-73c039f80ae3.jpeg)
+4)https://user-images.githubusercontent.com/83774070/122083616-a48d5a80-ce1e-11eb-845c-73c039f80ae3.jpeg)
