@@ -14,3 +14,6 @@ Problem definiton:Design the box transfer machine to transfer the boxes, which i
 
 
 <a href="https://ibb.co/Kzrd72W"><img src="https://i.ibb.co/fGxftkH/Screenshot-45.png" alt="Screenshot-45" border="0"></a>
+
+## Morhological chart
+![](https://user-images.githubusercontent.com/83766342/120937198-ce14fa80-c729-11eb-9757-a9cfeed03dfe.png)
