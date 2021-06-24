@@ -44,4 +44,5 @@
  | |Use of standard parts| |   |
  | |Cost| |     |
  ## C)Selected Design
-
+![](<a href="https://imgbb.com/"><img src="https://i.ibb.co/Bfg7MGb/box-transfer-2.jpg" alt="box-transfer-2" border="0"></a>)
+## D)Product architecture
