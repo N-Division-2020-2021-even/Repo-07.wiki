@@ -10,4 +10,5 @@
 ## B) PUGH CHART
  |_**Design Objectives**_|_**Weights**_|_**Design 1**_|_**Design 2**_|_**Design 3**_|_**Design 4**_|
  |-----------------------|-------------|--------------|--------------|--------------|--------------|
- |Safety|10|+|-|
+ |Safety|10|+|-|Datum|+|
+ |Ease of use|8|++|+|Datum|+|
