@@ -8,7 +8,7 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Bfg7MGb/box-transfer-2.jpg" alt="box-transfer-2" border="0"></a>
 
 3)
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4tZ0MvbEofZTKvJSD_CPzztsmTUgZCVmUW9IdaDIYj01YB2FDLMPJGR4kXnnpsawIVagXfPnix_m9g&usqp=CAU)
+![](https://user-images.githubusercontent.com/84016535/122950655-415d7400-d39a-11eb-8e00-844477940e91.jpg)
 
 4)
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsw-FYufRwQH_PwZSJcDio0JuZ__4zS2vO8OI0678dnH8HUQopiis8NClcSXe3fkK8GsY&usqp=CAU)
+![](https://user-images.githubusercontent.com/83774070/122083616-a48d5a80-ce1e-11eb-845c-73c039f80ae3.jpeg)
