@@ -41,4 +41,6 @@ Design the box transfer machine to transfer the boxes, which is user friendly.De
 ![](<a href="https://ibb.co/m5vzbpN"><img src="https://i.ibb.co/YBDjPg0/conveyor-belt-2.jpg" alt="conveyor-belt-2" border="0"></a><br /><a target='_blank' href='https://emoticoncentral.com/category/horse-racing'>horse racing emojis</a><br />)
 ### Design 2
 ![](<a href="https://imgbb.com/"><img src="https://i.ibb.co/Bfg7MGb/box-transfer-2.jpg" alt="box-transfer-2" border="0"></a>)
+### Design 3
+![](![](https://user-images.githubusercontent.com/84016535/122950655-415d7400-d39a-11eb-8e00-844477940e91.jpg))
 
