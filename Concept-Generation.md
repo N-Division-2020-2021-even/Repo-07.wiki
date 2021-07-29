@@ -5,7 +5,7 @@
 |Low cost|should be prepare in less time|hold box tightly|
 |eco-friendly|hold at least 10kg of boxes|indicate after transfer of boxes|
 |should reduce human work|work continuosly 4-5 hours per day|   -     |
-|   -    |price should not exceed 5000|    -     |
+|   -    |price should not exceed 8000|    -     |
 ## Questions and answers
 |SI NO.|Questions|Answers|Objective/function/constraint|
 |------|---------|-------|-----------------------------|
