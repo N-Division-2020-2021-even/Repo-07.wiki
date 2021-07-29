@@ -69,10 +69,17 @@ f)Motor sizing and battery sizing.
               =13379.06kg
 
   Force (F)=mgu
+         
            =13379.06 x 9.8 x0.4
+        
            =52445.68
+       
            =52.445kN
   
 Torque(t)=FD/2n
+
+
          =52445.68 X 0.25 /2×0.9
+
+
 Torque = 7.28 412 kNm
