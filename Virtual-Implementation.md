@@ -25,7 +25,7 @@ a)Image of 3D modeling of each subsystem and assembly of the entire subsystem.
 
 
 
-f)Motor sizing and battery sizing.
+**f)Motor sizing and battery sizing.**
       
 
 
