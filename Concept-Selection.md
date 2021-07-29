@@ -44,6 +44,7 @@
  | |Use of standard parts| |   |
  | |Cost| |     |
  ## C)Selected Design
+https://ibb.co/3zdGFcc
 
 ## D)Product architecture
    
