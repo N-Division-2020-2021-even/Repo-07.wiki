@@ -25,7 +25,7 @@
 
 
 
-**f)Motor sizing and battery sizing.**
+**e)Motor sizing and battery sizing.**
       
 
 
